@@ -65,6 +65,7 @@ Awesome list of PlayStation 2 homebrew, tools and games.
 - [CheatDevice](https://www.psx-place.com/threads/cheat-device-continuation.40824/) A Game enhancer for PlayStation 2 similar to Action Replay, GameShark, and CodeBreaker.​
 - [GSM](https://www.ps2-home.com/forum/viewtopic.php?f=12&t=53) Homebrew utility for the PlayStation 2 (PS2) that allows users to change the video output mode of the console
 - [HDLBatchInstaller](https://www.psx-place.com/threads/hdl-batch-installer.34063/) GUI (graphical user interface) designed to install games into a PS2 internal HDD.
+- [hdl-dump](https://github.com/ps2homebrew/hdl-dump)  Install games in HDLoader format to APA-formatted hard drive 
 - [Memory Card Annihilator](https://www.ps2-home.com/forum/viewtopic.php?f=69&t=116) Homebrew tool for formatting/unformatting memory cards.
 - [NetSurf](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=8665) A web browser for the PlayStation 2.
 - [PS2IRC](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=1418) A basic IRC client for the PS2.
