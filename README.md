@@ -70,6 +70,7 @@ Awesome list of PlayStation 2 homebrew, tools and games.
 - [PS2IRC](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=1418) A basic IRC client for the PS2.
 - [PS2 Linux Live CD](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=8660) A live linux distribution for the PS2.
 - [Reboot](https://www.ps2-home.com/forum/viewtopic.php?f=11&t=13934) Reboots the PS2.
+- [RetroNas](https://github.com/retronas/retronas/wiki/OpenPS2Loader)  Network storage for different retro computers and consoles, to be used with OpenPS2Loader
 
 ## PC Tools
 
