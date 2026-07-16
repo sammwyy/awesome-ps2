@@ -78,6 +78,7 @@ Awesome list of PlayStation 2 homebrew, tools and games.
 - [Bmp2Icon](https://www.ps2-home.com/forum/viewtopic.php?f=58&t=7074) Tool which will take a 128x128 24-bit bitmap, and convert it into a PS2 memory card icon file.
 - [DockerSMB](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=9507) Can be used to quick setup a simple Samba container in host network mode.
 - [Mastercode Finder](https://www.ps2-home.com/forum/viewtopic.php?f=27&t=92) Tool to assists users in identifying master codes required for creating or using cheat codes.
+- [OrbitOPL Toolbox](https://github.com/Luden02/OrbitOPL-Toolbox) A modern, fast and cross-platform utility to manage your OPL Library.
 - [OPL Manager](https://oplmanager.com/) A PC application for manage OPL instances.
 - [PS2-Covers](https://github.com/xlenore/ps2-covers) A repository collection of PS2 game covers.
 - [PS2Klient](https://www.ps2-home.com/forum/viewtopic.php?f=107&t=5016) GUI wrapper for the classic PS2Client.
