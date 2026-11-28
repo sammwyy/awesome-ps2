@@ -92,6 +92,7 @@ Awesome list of PlayStation 2 homebrew, tools and games.
 - [Prussia](https://github.com/Ravenslofty/prussia) Reimplementation of the PS2 SDK in Rust.
 - [Tyra](https://github.com/h4570/tyra/) Framework for developing homebrew games for the PS2 using C++.
 - [ZigStation2](https://github.com/FalsePattern/ZigStation2) PlayStation 2 homebrew development library written in Zig
+- [PS2BUILD](https://github.com/ps2build/ps2build) Modern PS2 homebrew development.
 
 ## Emulators
 
